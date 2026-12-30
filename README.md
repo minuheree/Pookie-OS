@@ -1,4 +1,6 @@
-# Pookie OS
+<p align="center"><img src="assets/header.svg" alt="Pookie OS — Fast. Friendly. Yours." width="100%"></p>
+
+<p align="center"><sub>Version 1.0 &nbsp;·&nbsp; UEFI + Legacy BIOS &nbsp;·&nbsp; Online updates &nbsp;·&nbsp; No ads</sub></p>
 
 Pookie OS is a small desktop operating system I'm building under PookieSoft. The idea is simple: a clean desktop that feels friendly, runs fine on a normal laptop, and doesn't fight with the user. No ads, no forced restarts, no confusing settings pages.
 
@@ -66,6 +68,8 @@ It verifies the download before installing and never restarts your PC without as
 - Some hardware (especially newer Wi-Fi cards) may not be detected yet. If yours isn't, open an issue with your laptop model.
 - A few Windows programs run through Wine, many don't. It's not a full Windows replacement.
 - Microsoft Office isn't bundled. You can try installing your own licensed copy, but compatibility varies.
+
+<p align="center"><img src="assets/paw-divider.svg" alt="" width="70%"></p>
 
 ## Links
 
