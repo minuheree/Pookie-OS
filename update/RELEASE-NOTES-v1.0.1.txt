@@ -1,0 +1,4 @@
+Pookie OS 1.0.1
+- Online update server: GitHub Releases (minuheree/Pookie-OS)
+- pookie-update check / install command
+- Checksum verified before install, no forced restart

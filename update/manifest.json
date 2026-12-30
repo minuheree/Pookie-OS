@@ -1,0 +1,10 @@
+{
+  "name": "Pookie OS",
+  "version": "1.0.1",
+  "channel": "stable",
+  "package": "pookieos-update_1.0.1_amd64.deb",
+  "sha256": "da31874ed2c200acc5090a6fd00b1d7d91108164a563b81fe1321961f48e3e17",
+  "notes": "First online update: GitHub update server, hang fix client, notification meow",
+  "min_version": "1.0.0",
+  "server": "https://github.com/minuheree/Pookie-OS"
+}

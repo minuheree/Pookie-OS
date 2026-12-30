@@ -1,0 +1,8 @@
+Pookie OS Update - GitHub Release Guide (Minhaj)
+Repo: https://github.com/minuheree/Pookie-OS (Public)
+1) Repo > Releases > Draft a new release
+2) Tag: v1.0.1  Title: Pookie OS 1.0.1
+3) Asset upload: manifest.json, pookieos-update_1.0.1_amd64.deb, SHA256SUMS.txt (ZIP na, alada alada)
+4) Publish release
+5) Test: https://github.com/minuheree/Pookie-OS/releases/latest/download/manifest.json
+6) OS command: pookie-update check / pookie-update install
