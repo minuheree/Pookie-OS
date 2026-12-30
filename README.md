@@ -70,7 +70,7 @@ It verifies the download before installing and never restarts your PC without as
 ## Links
 
 - [Install guide](docs/INSTALL.md) · [FAQ](docs/FAQ.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md)
-- Facebook: [MH Technology](https://www.facebook.com/61595456624863)
+- Facebook: [@minuhereee](https://www.facebook.com/minuhereee)
 - Instagram: [@minuhereee](https://instagram.com/minuhereee)
 - TikTok: [@minucandoit](https://tiktok.com/@minucandoit)
 - Telegram: [@minuhereee](https://t.me/minuhereee)

@@ -13,7 +13,7 @@ Never share your password, OTP, or private keys in an issue.
 
 ## Follow us
 
-- Facebook (MH Technology): https://www.facebook.com/61595456624863
+- Facebook: https://www.facebook.com/minuhereee
 - Instagram: https://instagram.com/minuhereee
 - TikTok: https://tiktok.com/@minucandoit
 - Telegram: https://t.me/minuhereee
