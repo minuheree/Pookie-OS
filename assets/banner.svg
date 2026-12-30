@@ -1,36 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Pookie OS — Fast. Friendly. Yours.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7eb9"/><stop offset=".48" stop-color="#a78bfa"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
-<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".34"/><stop offset="1" stop-color="#ffffff" stop-opacity=".10"/></linearGradient>
-<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-<filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="18"/></filter>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0f6"/><stop offset=".45" stop-color="#ffd6e8"/><stop offset="1" stop-color="#cdb4ff"/></linearGradient>
+<linearGradient id="title" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d6336c"/><stop offset="1" stop-color="#7048e8"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
 </defs>
-<rect width="1280" height="420" rx="40" fill="url(#bg)"/>
-<circle cx="1120" cy="30" r="230" fill="#fff" opacity=".16"/><circle cx="90" cy="400" r="210" fill="#fff" opacity=".13"/>
-<circle cx="210" cy="205" r="165" fill="url(#glow)"/>
-<path d="M0 330 C240 260 420 390 680 320 S1120 250 1280 320 L1280 420 L0 420 Z" fill="#ffffff" opacity=".12"/>
-<g fill="#fff"><path d="M1040 92l7 18 18 7-18 7-7 18-7-18-18-7 18-7z"/><path d="M1160 210l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" opacity=".85"/><circle cx="980" cy="300" r="5" opacity=".8"/><circle cx="430" cy="72" r="5" opacity=".7"/></g>
-<!-- Pookie cat -->
-<g transform="translate(78,62)">
-<ellipse cx="132" cy="272" rx="105" ry="18" fill="#5b21b6" opacity=".22" filter="url(#soft)"/>
-<polygon points="48,102 66,18 118,70" fill="#fff"/><polygon points="216,102 198,18 146,70" fill="#fff"/>
-<polygon points="62,88 72,42 102,72" fill="#fda4af"/><polygon points="202,88 192,42 162,72" fill="#fda4af"/>
-<circle cx="132" cy="152" r="112" fill="#ffffff"/>
-<ellipse cx="132" cy="196" rx="58" ry="42" fill="#fff7fb"/>
-<circle cx="92" cy="142" r="11" fill="#312244"/><circle cx="172" cy="142" r="11" fill="#312244"/>
-<circle cx="96" cy="138" r="3.5" fill="#fff"/><circle cx="176" cy="138" r="3.5" fill="#fff"/>
-<path d="M122 176 Q132 168 142 176 Q132 188 122 176Z" fill="#f472b6"/>
-<path d="M132 184 Q132 198 116 200 M132 184 Q132 198 148 200" stroke="#312244" stroke-width="5" fill="none" stroke-linecap="round"/>
-<ellipse cx="58" cy="182" rx="20" ry="11" fill="#fbcfe8"/><ellipse cx="206" cy="182" rx="20" ry="11" fill="#fbcfe8"/>
-<g stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"><path d="M18 164 L62 172"/><path d="M22 196 L64 190"/><path d="M246 164 L202 172"/><path d="M242 196 L200 190"/></g>
-<path d="M104 58 Q132 38 160 58" stroke="#f9a8d4" stroke-width="9" fill="none" stroke-linecap="round"/>
+<rect width="1280" height="420" rx="36" fill="url(#bg)"/>
+<circle cx="1120" cy="60" r="230" fill="url(#glow)"/><circle cx="120" cy="390" r="210" fill="url(#glow)"/>
+<g fill="#ffffff" opacity=".55"><circle cx="90" cy="80" r="5"/><circle cx="1180" cy="330" r="6"/><circle cx="1040" cy="110" r="4"/><circle cx="230" cy="330" r="4"/><path d="M1010 300l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/><path d="M180 110l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/></g>
+<!-- cat -->
+<g transform="translate(150,72)">
+<path d="M55 78 L82 18 L128 58 M205 58 L252 18 L278 78" fill="#ff8fab" stroke="#d6336c" stroke-width="7" stroke-linejoin="round"/>
+<path d="M76 66 L90 36 L112 56 M222 56 L244 36 L258 66" fill="#ffe3ee"/>
+<ellipse cx="167" cy="145" rx="132" ry="112" fill="#ffb3c6" stroke="#d6336c" stroke-width="7"/>
+<circle cx="118" cy="132" r="13" fill="#3b1530"/><circle cx="216" cy="132" r="13" fill="#3b1530"/>
+<circle cx="122" cy="127" r="4" fill="#fff"/><circle cx="220" cy="127" r="4" fill="#fff"/>
+<ellipse cx="82" cy="172" rx="24" ry="13" fill="#ff8fab" opacity=".75"/><ellipse cx="252" cy="172" rx="24" ry="13" fill="#ff8fab" opacity=".75"/>
+<path d="M155 164 q12-9 24 0 q-4 13-12 13 q-8 0-12-13z" fill="#d6336c"/>
+<path d="M167 177 q0 16-20 16 M167 177 q0 16 20 16" fill="none" stroke="#7a1f45" stroke-width="5" stroke-linecap="round"/>
+<g stroke="#a61e4d" stroke-width="4" stroke-linecap="round"><path d="M28 155 L82 164 M34 190 L84 180 M306 155 L252 164 M300 190 L250 180"/></g>
 </g>
-<text x="390" y="158" font-family="Segoe UI,Inter,Arial,sans-serif" font-size="96" font-weight="800" letter-spacing="-2" fill="#ffffff">Pookie OS</text>
-<text x="396" y="214" font-family="Segoe UI,Inter,Arial,sans-serif" font-size="38" font-weight="600" fill="#ffffff">Fast. Friendly. Yours.</text>
-<text x="396" y="258" font-family="Segoe UI,Inter,Arial,sans-serif" font-size="23" fill="#ffffff" opacity=".94">A friendly desktop OS by PookieSoft</text>
-<g font-family="Segoe UI,Inter,Arial,sans-serif" font-size="19" font-weight="700" fill="#ffffff">
-<rect x="396" y="292" width="158" height="42" rx="21" fill="url(#glass)" stroke="#ffffff" stroke-opacity=".45"/><text x="475" y="320" text-anchor="middle">UEFI + Legacy</text>
-<rect x="570" y="292" width="150" height="42" rx="21" fill="url(#glass)" stroke="#ffffff" stroke-opacity=".45"/><text x="645" y="320" text-anchor="middle">Online updates</text>
-<rect x="736" y="292" width="104" height="42" rx="21" fill="url(#glass)" stroke="#ffffff" stroke-opacity=".45"/><text x="788" y="320" text-anchor="middle">No ads</text>
+<text x="560" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="96" font-weight="800" fill="url(#title)">Pookie OS</text>
+<text x="566" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="600" fill="#5f2a4a">Fast. Friendly. Yours.</text>
+<text x="566" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#7a4a66">A beautiful desktop OS for everyday PCs — by PookieSoft</text>
+<g font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">
+<rect x="566" y="292" width="178" height="44" rx="22" fill="#ffffff" opacity=".82"/><text x="592" y="321" fill="#c2255c">UEFI + Legacy</text>
+<rect x="760" y="292" width="190" height="44" rx="22" fill="#ffffff" opacity=".82"/><text x="788" y="321" fill="#5f3dc4">Online updates</text>
+<rect x="966" y="292" width="132" height="44" rx="22" fill="#ffffff" opacity=".82"/><text x="1000" y="321" fill="#0b7285">No ads</text>
 </g>
 </svg>
