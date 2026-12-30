@@ -1,9 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="60 40 300 300">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8fc7"/><stop offset=".55" stop-color="#b388ff"/><stop offset="1" stop-color="#6ec6ff"/></linearGradient></defs>
-<rect width="1280" height="420" rx="36" fill="url(#g)"/>
-<circle cx="1050" cy="90" r="150" fill="#ffffff" opacity=".18"/><circle cx="180" cy="360" r="180" fill="#ffffff" opacity=".14"/>
-<g transform="translate(110,95)"><circle cx="90" cy="105" r="78" fill="#fff"/><polygon points="35,55 55,5 85,42" fill="#fff"/><polygon points="145,55 125,5 95,42" fill="#fff"/><polygon points="42,48 54,22 72,40" fill="#ff8fc7"/><polygon points="138,48 126,22 108,40" fill="#ff8fc7"/><circle cx="62" cy="100" r="9" fill="#332244"/><circle cx="118" cy="100" r="9" fill="#332244"/><path d="M78 128 Q90 140 102 128" stroke="#332244" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="45" cy="125" rx="14" ry="8" fill="#ffb3d9"/><ellipse cx="135" cy="125" rx="14" ry="8" fill="#ffb3d9"/></g>
-<text x="340" y="185" font-family="Segoe UI,Arial,sans-serif" font-size="92" font-weight="800" fill="#ffffff">Pookie OS</text>
-<text x="345" y="245" font-family="Segoe UI,Arial,sans-serif" font-size="36" fill="#ffffff">Fast. Friendly. Yours.</text>
-<text x="345" y="305" font-family="Segoe UI,Arial,sans-serif" font-size="24" fill="#ffffff" opacity=".92">by PookieSoft  |  CEO: Mohammad Minhaj Howlader</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Pookie OS logo">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7eb9"/><stop offset=".52" stop-color="#a78bfa"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
+<rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+<circle cx="430" cy="70" r="120" fill="#fff" opacity=".16"/><circle cx="60" cy="460" r="130" fill="#fff" opacity=".13"/>
+<path d="M402 112l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#fff"/>
+<g transform="translate(86,92)">
+<polygon points="52,112 72,16 128,74" fill="#fff"/><polygon points="288,112 268,16 212,74" fill="#fff"/>
+<polygon points="68,96 80,44 112,78" fill="#fda4af"/><polygon points="272,96 260,44 228,78" fill="#fda4af"/>
+<circle cx="170" cy="176" r="140" fill="#ffffff"/>
+<ellipse cx="170" cy="230" rx="72" ry="52" fill="#fff7fb"/>
+<circle cx="118" cy="166" r="14" fill="#312244"/><circle cx="222" cy="166" r="14" fill="#312244"/>
+<circle cx="123" cy="161" r="4.5" fill="#fff"/><circle cx="227" cy="161" r="4.5" fill="#fff"/>
+<path d="M157 208 Q170 198 183 208 Q170 223 157 208Z" fill="#f472b6"/>
+<path d="M170 218 Q170 235 150 238 M170 218 Q170 235 190 238" stroke="#312244" stroke-width="6" fill="none" stroke-linecap="round"/>
+<ellipse cx="74" cy="216" rx="25" ry="14" fill="#fbcfe8"/><ellipse cx="266" cy="216" rx="25" ry="14" fill="#fbcfe8"/>
+<g stroke="#c4b5fd" stroke-width="5" stroke-linecap="round"><path d="M8 196 L62 205"/><path d="M14 234 L64 226"/><path d="M332 196 L278 205"/><path d="M326 234 L276 226"/></g>
+<path d="M134 62 Q170 38 206 62" stroke="#f9a8d4" stroke-width="11" fill="none" stroke-linecap="round"/>
+</g>
 </svg>

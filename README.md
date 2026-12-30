@@ -12,6 +12,8 @@
 
 **Fast. Friendly. Yours.**
 
+<p align="center"><a href="docs/INSTALL.md">Install</a> · <a href="docs/FAQ.md">FAQ</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="docs/UPDATE.md">Updates</a> · <a href="docs/SUPPORT.md">Support</a> · <a href="CHANGELOG.md">Changelog</a></p>
+
 Pookie OS is a friendly desktop operating system by **PookieSoft**, led by CEO **Mohammad Minhaj Howlader**. It is designed to be simple for new users, smooth on medium PCs, and beautiful to use every day — with a clean top bar, a centered Dock, rounded windows, and the Pookie cat mascot.
 
 <p align="center"><img src="screenshots/desktop.svg" alt="Pookie OS desktop — real screenshot" width="88%"></p>
