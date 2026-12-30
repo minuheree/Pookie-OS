@@ -106,6 +106,15 @@ pookie-update install   # download, verify checksum, install
 
 Or use **Settings → Pookie Update → Check for updates**. Your PC never restarts without your permission. Details: [docs/UPDATE.md](docs/UPDATE.md)
 
+## 🌐 Follow PookieSoft
+
+| Platform | Link |
+|---|---|
+| 📘 Facebook (MH Technology) | [facebook.com/61595456624863](https://www.facebook.com/61595456624863) |
+| 📸 Instagram | [@minuhereee](https://instagram.com/minuhereee) |
+| 🎵 TikTok | [@minucandoit](https://tiktok.com/@minucandoit) |
+| ✈️ Telegram | Coming soon |
+
 ## 💬 Support
 
 | Need | Where |

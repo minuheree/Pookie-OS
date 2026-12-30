@@ -10,3 +10,10 @@ When reporting a problem, include:
 4. A photo or screenshot of the error
 
 Never share your password, OTP, or private keys in an issue.
+
+## Follow us
+
+- Facebook (MH Technology): https://www.facebook.com/61595456624863
+- Instagram: https://instagram.com/minuhereee
+- TikTok: https://tiktok.com/@minucandoit
+- Telegram: coming soon
