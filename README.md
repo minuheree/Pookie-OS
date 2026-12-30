@@ -45,7 +45,8 @@ Pookie OS is a friendly desktop operating system by **PookieSoft**, led by CEO *
 
 ## Download & install
 
-1. Download the latest ISO from the [Releases](https://github.com/minuheree/Pookie-OS/releases) page.
+1. Download **PookieOS-v1.0.iso** (1.99 GB, single file) from the [Releases](https://github.com/minuheree/Pookie-OS/releases) page.
+   SHA256: `ae476d6f39900d54fd638b076d2b2967e5960f1cb29015a08df69da96d4221e6`
 2. Write it to an 8 GB+ USB drive (for example with Rufus or balenaEtcher).
 3. Boot from the USB drive. The installer opens directly — there is no live desktop first.
 4. Choose language and keyboard, tick **I agree** on the User Policy, then choose your disk.
