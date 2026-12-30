@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="60 40 300 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8fc7"/><stop offset=".55" stop-color="#b388ff"/><stop offset="1" stop-color="#6ec6ff"/></linearGradient></defs>
+<rect width="1280" height="420" rx="36" fill="url(#g)"/>
+<circle cx="1050" cy="90" r="150" fill="#ffffff" opacity=".18"/><circle cx="180" cy="360" r="180" fill="#ffffff" opacity=".14"/>
+<g transform="translate(110,95)"><circle cx="90" cy="105" r="78" fill="#fff"/><polygon points="35,55 55,5 85,42" fill="#fff"/><polygon points="145,55 125,5 95,42" fill="#fff"/><polygon points="42,48 54,22 72,40" fill="#ff8fc7"/><polygon points="138,48 126,22 108,40" fill="#ff8fc7"/><circle cx="62" cy="100" r="9" fill="#332244"/><circle cx="118" cy="100" r="9" fill="#332244"/><path d="M78 128 Q90 140 102 128" stroke="#332244" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="45" cy="125" rx="14" ry="8" fill="#ffb3d9"/><ellipse cx="135" cy="125" rx="14" ry="8" fill="#ffb3d9"/></g>
+<text x="340" y="185" font-family="Segoe UI,Arial,sans-serif" font-size="92" font-weight="800" fill="#ffffff">Pookie OS</text>
+<text x="345" y="245" font-family="Segoe UI,Arial,sans-serif" font-size="36" fill="#ffffff">Fast. Friendly. Yours.</text>
+<text x="345" y="305" font-family="Segoe UI,Arial,sans-serif" font-size="24" fill="#ffffff" opacity=".92">by PookieSoft  |  CEO: Mohammad Minhaj Howlader</text>
+</svg>
