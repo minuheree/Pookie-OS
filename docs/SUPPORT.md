@@ -15,5 +15,5 @@ Never share your password, OTP, or private keys in an issue.
 
 - <img src="../assets/social/facebook.svg" width="16" height="16" alt="Facebook"> Facebook: https://www.facebook.com/minuhereee
 - <img src="../assets/social/instagram.svg" width="16" height="16" alt="Instagram"> Instagram: https://instagram.com/minuhereee
-- <img src="../assets/social/tiktok.svg" width="16" height="16" alt="TikTok"> TikTok: https://tiktok.com/@minucandoit
+- <img src="../assets/social/tiktok.svg" width="16" height="16" alt="TikTok"> TikTok: https://tiktok.com/@minuheree
 - <img src="../assets/social/telegram.svg" width="16" height="16" alt="Telegram"> Telegram: https://t.me/minuhereee
