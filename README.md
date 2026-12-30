@@ -73,7 +73,7 @@ It verifies the download before installing and never restarts your PC without as
 - Facebook: [MH Technology](https://www.facebook.com/61595456624863)
 - Instagram: [@minuhereee](https://instagram.com/minuhereee)
 - TikTok: [@minucandoit](https://tiktok.com/@minucandoit)
-- Telegram: coming soon
+- Telegram: [@minuhereee](https://t.me/minuhereee)
 
 ## Support
 

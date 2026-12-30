@@ -16,4 +16,4 @@ Never share your password, OTP, or private keys in an issue.
 - Facebook (MH Technology): https://www.facebook.com/61595456624863
 - Instagram: https://instagram.com/minuhereee
 - TikTok: https://tiktok.com/@minucandoit
-- Telegram: coming soon
+- Telegram: https://t.me/minuhereee
