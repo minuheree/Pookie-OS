@@ -70,10 +70,10 @@ It verifies the download before installing and never restarts your PC without as
 ## Links
 
 - [Install guide](docs/INSTALL.md) · [FAQ](docs/FAQ.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md)
-- Facebook: [@minuhereee](https://www.facebook.com/minuhereee)
-- Instagram: [@minuhereee](https://instagram.com/minuhereee)
-- TikTok: [@minucandoit](https://tiktok.com/@minucandoit)
-- Telegram: [@minuhereee](https://t.me/minuhereee)
+- <img src="assets/social/facebook.svg" width="16" height="16" alt="Facebook"> Facebook: [@minuhereee](https://www.facebook.com/minuhereee)
+- <img src="assets/social/instagram.svg" width="16" height="16" alt="Instagram"> Instagram: [@minuhereee](https://instagram.com/minuhereee)
+- <img src="assets/social/tiktok.svg" width="16" height="16" alt="TikTok"> TikTok: [@minucandoit](https://tiktok.com/@minucandoit)
+- <img src="assets/social/telegram.svg" width="16" height="16" alt="Telegram"> Telegram: [@minuhereee](https://t.me/minuhereee)
 
 ## Support
 
