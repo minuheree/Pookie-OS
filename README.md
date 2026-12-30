@@ -20,10 +20,15 @@
 > ### ✨ A friendly desktop, made to feel like home
 > **Pookie OS** by **PookieSoft** — led by CEO **Mohammad Minhaj Howlader** — is simple for new users, smooth on medium PCs, and beautiful every day: clean top bar, centered Dock, rounded windows, and the Pookie cat mascot. 🐾
 
+<p align="center"><img src="assets/kawaii-badges.svg" alt="Kawaii UI, meow sound, smooth Dock, no ads" width="88%"></p>
+
+<p align="center"><img src="assets/anime-mascot.svg" alt="Pookie-chan — original anime-style cat mascot of Pookie OS" width="340"></p>
+<p align="center"><sub>🌸 Meet <b>Pookie-chan</b> — our original anime-style cat mascot, drawn for Pookie OS. Sakura, sparkles and a soft meow included. 🐾</sub></p>
+
 <p align="center"><img src="screenshots/desktop.svg" alt="Pookie OS desktop — real screenshot" width="92%"></p>
 <p align="center"><sub>📸 Real Pookie OS desktop — captured from the OS itself, not an illustration.</sub></p>
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="assets/sakura-divider.svg" alt="" width="100%"></p>
 
 ## 🖼️ Gallery
 
@@ -35,7 +40,7 @@
 | **📷 Camera** | **🛍️ Pookie Store** |
 | <img src="screenshots/camera.svg" alt="Camera" width="100%"> | <img src="screenshots/store.svg" alt="Pookie Store" width="100%"> |
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="assets/sakura-divider.svg" alt="" width="100%"></p>
 
 ## 🌸 Highlights
 
@@ -55,7 +60,7 @@
 | 🐱 | **Meow sound** | Soft meow notification by default — change it any time |
 | 🚫 | **No ads** | No ads, no forced restarts. Ever. |
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="assets/sakura-divider.svg" alt="" width="100%"></p>
 
 ## 🧩 System requirements
 
@@ -67,7 +72,7 @@
 | 🔌 Firmware | UEFI or Legacy BIOS | UEFI |
 | 🔑 USB drive | 8 GB | 8 GB+ |
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="assets/sakura-divider.svg" alt="" width="100%"></p>
 
 ## 📥 Download & install
 
@@ -111,7 +116,7 @@ Or use **Settings → Pookie Update → Check for updates**. Your PC never resta
 
 Please include your PC model, RAM, and a photo/screenshot of any error.
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="assets/sakura-divider.svg" alt="" width="100%"></p>
 
 ## 🏢 Project
 

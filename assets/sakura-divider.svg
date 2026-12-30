@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-label="Sakura divider">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fbcfe8"/><stop offset=".5" stop-color="#ff6fae"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient></defs>
+  <rect x="30" y="34" width="1140" height="4" rx="2" fill="url(#g)"/>
+  <g fill="#ffb7d5">
+    <path d="M600 8c10 12 10 24 0 34-10-10-10-22 0-34z"/>
+    <path d="M566 22c16 2 26 10 30 24-14 0-26-8-30-24z"/>
+    <path d="M634 22c-16 2-26 10-30 24 14 0 26-8 30-24z"/>
+    <path d="M574 52c12-8 24-8 34 0-10 10-24 10-34 0z"/>
+    <path d="M626 52c-12-8-24-8-34 0 10 10 24 10 34 0z"/>
+  </g>
+  <circle cx="600" cy="40" r="7" fill="#ffd166"/>
+  <g fill="#f9a8d4"><circle cx="250" cy="36" r="6"/><circle cx="950" cy="36" r="6"/><circle cx="430" cy="36" r="4"/><circle cx="770" cy="36" r="4"/></g>
+  <g fill="#fff"><path d="M330 22l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path d="M870 22l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/></g>
+</svg>
